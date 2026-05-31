@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>음악 도둑을 잡아라</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🔍 음악 도둑을 잡아라! 🎵</h1>
+
+  <h2 id="missionTitle">1단계 : 숨겨진 악기 찾기</h2>
+
+  <p id="story">
+    음악 도둑이 악기 소리를 숨겨 놓았어요!
+    탐정단 친구들이 찾아주세요!
+  </p>
+
+  <div class="status">
+    <span id="stage">현재 단계 : 1</span>
+    <span id="score">탐정 점수 : 0</span>
+  </div>
+
+  <button id="startBtn">🚨 미션 시작</button>
+
+  <div id="gameArea">
+
+    <p id="message">
+      버튼을 눌러 미션을 시작하세요.
+    </p>
+
+    <div class="instrument-area">
+
+      <button class="instrument" data-name="piano">
+        🎹
+        <span>피아노</span>
+      </button>
+
+      <button class="instrument" data-name="guitar">
+        🎸
+        <span>기타</span>
+      </button>
+
+      <button class="instrument" data-name="drum">
+        🥁
+        <span>북</span>
+      </button>
+
+    </div>
+
+    <div id="sequence"></div>
+
+  </div>
+
+  <button id="checkBtn">정답 확인</button>
+  <button id="restartBtn">처음으로</button>
+
+  <div id="badge"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
