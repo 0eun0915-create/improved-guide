@@ -161,7 +161,9 @@ checkBtn.addEventListener("click", () => {
         "🏆 음악 도둑 검거 성공!";
 
       badge.innerHTML =
-        "🏅 최고의 소리 탐정단";
+"<div class='winner'>✨ 최고의 소리 탐정단 ✨</div>";
+
+createBigStars();
 
       message.textContent =
         "모든 미션 성공!";
@@ -229,3 +231,29 @@ restartBtn.addEventListener("click", () => {
   message.textContent =
     "버튼을 눌러 미션을 시작하세요.";
 });
+function createBigStars(){
+
+  for(let i=0; i<40; i++){
+
+    const star =
+    document.createElement("div");
+
+    star.classList.add("bigStar");
+
+    star.textContent = "⭐";
+
+    star.style.left =
+    Math.random()*100 + "vw";
+
+    star.style.top =
+    Math.random()*50 + "vh";
+
+    document.body.appendChild(star);
+
+    setTimeout(()=>{
+      star.remove();
+    },2500);
+
+  }
+
+}
